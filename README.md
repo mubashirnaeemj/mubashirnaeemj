@@ -2,7 +2,7 @@
 
 # Mubashir Naeem Janjua
 
-### AI Automation Engineer · Python Backend · LLM & Workflow Automation
+### AI Automation Developer · Python Backend · LLM & Workflow Automation
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://mubashir-naeem-janjua.lovable.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mubashir-naeem-251595280/)
@@ -14,12 +14,12 @@
 
 ## About
 
-I'm an AI Automation Developer at **Axioware** (since January 2026), where I build and maintain production systems that connect LLMs, voice agents and CRMs: scheduled AI calling, call scoring, SMS agents and lead enrichment. I hold a BS in Artificial Intelligence (SMIU, 2026) and have a data analytics background (SQL, pandas, Power BI, Tableau).
+I'm an AI Automation Developer at **Axioware** (since January 2026), where I build and maintain production systems that connect LLMs, voice agents and CRMs: scheduled AI calling, call scoring, SMS agents, appointment automation and an AI sponsorship-matching SaaS. I hold a BS in Artificial Intelligence (SMIU, 2026) and have a data analytics background (SQL, pandas, Power BI, Tableau).
 
 - Most of my work sits where LLMs, backend engineering and CRM/API integration meet
-- I care about systems that keep running: retries, logging, error handling and clear data models
+- I care about systems that behave safely when the AI is unsure: human handoff, duplicate protection, retries, logging and testing on real conversations
 - Before automating a process, I take the time to understand how the business actually runs it today
-- Open to **AI automation, backend and data/database engineering roles**
+- Open to **AI automation, backend and data/database engineering roles**, and freelance projects
 
 ---
 
@@ -34,6 +34,7 @@ I'm an AI Automation Developer at **Axioware** (since January 2026), where I bui
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white)
 
 **Backend & Databases**
 
@@ -41,7 +42,10 @@ I'm an AI Automation Developer at **Axioware** (since January 2026), where I bui
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
 
 **Frontend**
@@ -71,14 +75,18 @@ I'm an AI Automation Developer at **Axioware** (since January 2026), where I bui
 ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
 ![Deepgram](https://img.shields.io/badge/Deepgram-13EF93?style=flat-square)
 ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
+![Monday.com](https://img.shields.io/badge/Monday.com-FF3D57?style=flat-square&logo=mondaydotcom&logoColor=white)
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-1F6FEB?style=flat-square)
 ![Airtable](https://img.shields.io/badge/Airtable-18BFFF?style=flat-square&logo=airtable&logoColor=white)
 ![Calendly](https://img.shields.io/badge/Calendly-006BFF?style=flat-square&logo=calendly&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
+![Dropbox](https://img.shields.io/badge/Dropbox-0061FF?style=flat-square&logo=dropbox&logoColor=white)
 
-**Infra**
+**APIs & Infra**
 
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
 </div>
 
@@ -88,12 +96,17 @@ I'm an AI Automation Developer at **Axioware** (since January 2026), where I bui
 
 ### AI Automation Developer, Axioware (Jan 2026 – Present)
 
+Client work and product code is private. The projects below are described without client names.
+
 | Project | What it does | Tech |
 |---|---|---|
-| **AI Calling Platform + Call Rubric Scoring** | Scheduled outbound AI calling with voicemail redial and local-presence caller IDs; post-call webhooks save every call to a 9-table PostgreSQL schema and sync to Salesforce and Google Sheets. Includes an LLM rubric pipeline that scores sales reps' calls, plus a React analytics dashboard. **5,400+ Salesforce-driven calls to 1,500+ leads, 1,275 calls at peak in a single day.** | FastAPI · Celery · PostgreSQL · ElevenLabs · React · TypeScript · Railway |
-| **Five-Flow n8n SMS & Call System** | Built solo (about 77 nodes): inbound call routing by business hours, local-presence outbound calls, a Claude-powered SMS agent that qualifies sellers, Calendly scheduling links by text, and post-call scoring posted to Salesforce. | n8n · Claude · ElevenLabs · Twilio · Calendly · Salesforce |
-| **Lead Enrichment System** | Researches raw business leads, generates pain points, value propositions, objection handlers and cold-call scripts, calculates a lead score and tier, and writes results to Airtable and Close.com. Single-lead and batch modes with retries and central logging. | n8n · OpenAI · Airtable · Close.com |
-| **AI Calling Assistant** | Desktop app that transcribes live calls and suggests replies to sales agents, with Salesforce lead lookup by phone number. | Electron · Deepgram · LLM |
+| **AI Calling & Call-Scoring Platform**<br>*Mar 2026 – Present* | Schedules outbound AI calls through ElevenLabs (voicemail redial, local-presence caller IDs), saves every call to PostgreSQL and syncs results to Salesforce and Google Sheets. An LLM rubric pipeline scores sales calls, and a React dashboard shows live analytics. I built much of the dispatch and data layer, and the **AI invoice workflow end to end**: upload a PDF or image, OpenAI extracts the fields, the user reviews, and it fills a Google Sheet and archives the receipt to Dropbox. **5,400+ Salesforce-driven calls to 1,500+ leads, 1,275 calls at peak in a single day.** | FastAPI · Celery · PostgreSQL · ElevenLabs · Salesforce · React · TypeScript · Railway |
+| **AI SMS Receptionist for a Clinic**<br>*Nov 2026* | An n8n agent that books, reschedules and cancels appointments by text through the Zurili API. Handles timezones, keeps a rolling conversation summary, hands unclear requests to staff, sends missed-appointment reminders and renews its API token automatically. Tested by replaying historical patient conversations. | n8n · Claude · Zurili · Supabase |
+| **MAVLIT, AI Sponsorship Matching SaaS**<br>*Jul – Oct 2026* | Matches content creators with relevant brands: hard filters, a pgvector shortlist and LLM 0 to 100 match scoring, plus AI-written pitches and rate estimates. Apify, YouTube and Apollo enrichment pipelines feed a 3,600+ brand database. I built the backend and connected the React frontend. Beta. | FastAPI · PostgreSQL · pgvector · LLMs · React |
+| **SF Voice AI**<br>*May 2026* | Prototype desktop call coach. Captures the rep and the lead on separate audio streams, transcribes live with Deepgram, suggests replies with Claude and looks up the lead in Salesforce by phone number. | Electron · Deepgram · Claude · Salesforce |
+| **Five-Flow n8n Call & SMS System**<br>*Apr 2026* | Built solo (about 77 nodes) for a real estate company and live in production: inbound call routing by business hours, local-presence outbound calls, a Claude SMS agent that qualifies sellers, Calendly booking by text, and post-call scoring posted to Salesforce. | n8n · Claude · ElevenLabs · Twilio · Calendly · Salesforce |
+| **Google Sheets and Monday.com Two-Way Sync** | Paste Monday lead IDs into a sheet and every row fills with the latest deal data; edits in the sheet push back to Monday through GraphQL mutations. Batching, retries and a custom menu for non-technical users. | Apps Script · Monday.com GraphQL API |
+| **Lead Enrichment System**<br>*Jan – Feb 2026* | Researches raw business leads, generates pain points, value propositions, objection handlers and cold-call scripts, calculates a lead score and tier, and writes results to Airtable and Close.com. Single-lead and batch modes with retries and central logging. | n8n · OpenAI · Airtable · Close.com |
 | **Generative AI Video Pipeline** | Turns raw footage into platform-ready clips in about 5 minutes and auto-posts to Instagram, Facebook and YouTube; tested on 50+ videos. | Zapier · OpusClip · ChatGPT |
 
 ---
@@ -170,7 +183,7 @@ Bash         20 mins              █░░░░░░░░░░░░░░�
 
 ### Let's connect
 
-**mubashirnaeemj@gmail.com** · Open to AI automation, backend and data engineering roles
+**mubashirnaeemj@gmail.com** · Open to AI automation, backend and data engineering roles, and freelance projects
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-3B82F6?style=flat-square&logo=vercel&logoColor=white)](https://mubashir-naeem-janjua.lovable.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mubashir-naeem-251595280/)

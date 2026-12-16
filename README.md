@@ -151,6 +151,7 @@ Coursework includes Data Structures & Algorithms, Database Management Systems, M
 ```txt
 Total Time: 0 secs
 
+Other        2 mins               █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->

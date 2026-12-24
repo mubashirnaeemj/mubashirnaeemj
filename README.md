@@ -149,13 +149,13 @@ Coursework includes Data Structures & Algorithms, Database Management Systems, M
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 18 hrs 6 mins
+Total Time: 22 hrs 2 mins
 
-Python       11 hrs 15 mins       █████████████░░░░░░░░░░░░   51.52 %
-Other        3 hrs 43 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.07 %
-Markdown     2 hrs 26 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.19 %
-Bash         2 hrs 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.83 %
-Git Config   47 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 %
+Python       15 hrs 43 mins       ███████████████░░░░░░░░░░   61.90 %
+Markdown     3 hrs 52 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.26 %
+Other        3 hrs 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.19 %
+Bash         1 hr 14 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 %
+Git Config   43 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.83 %
 ```
 
 <!--END_SECTION:waka-->
